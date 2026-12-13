@@ -348,13 +348,13 @@ const experiences = [
     slug: "nova",
     category: "academic",
     title: "Northern Virginia Community College",
-    meta: "Computer Science | Coursework completed Dec 2026 | Expected final GPA 3.70 | Student Ambassador",
+    meta: "Computer Science Student | 4.0 GPA | Student Ambassador | Expected Graduation Dec 2026",
     location: "Woodbridge, Virginia, USA",
     tags: ["education", "leadership", "operations"],
     summary:
-      "Completed Computer Science coursework at NOVA with an expected final GPA of 3.70, two Presidential Scholar awards, two Dean’s List recognitions, and campus ambassador experience; official degree and GPA posting pending.",
+      "Computer Science student at NOVA with a 4.0 GPA, academic recognition, student leadership involvement, and campus ambassador experience.",
     overview:
-      "Northern Virginia Community College is my academic home. I completed my A.S. Computer Science coursework in December 2026 while balancing entrepreneurship, leadership roles, nonprofit community work, and international conferences. Degree conferral and final GPA posting are pending; my expected final GPA is 3.70/4.00.",
+      "Northern Virginia Community College is my academic home. I am studying Computer Science at NOVA while maintaining a 4.0 GPA and balancing entrepreneurship, leadership roles, nonprofit community work, and international conferences.",
     sections: [
       {
         title: "Education",
@@ -364,7 +364,7 @@ const experiences = [
       {
         title: "Academic excellence",
         body:
-          "I earned Presidential Scholar recognition twice, for Fall 2025 and Spring 2026 (issued December 19, 2025 and May 15, 2026), and Dean's List recognition twice, for Spring 2025 and Summer 2026 (issued May 16, 2025 and August 14, 2026). My expected final GPA is 3.70/4.00, pending official posting."
+          "I maintained a 4.0 GPA while balancing coursework with entrepreneurship, leadership activities, operational projects, nonprofit community work, and international conferences. I was recognized as a Presidential Scholar twice, for Fall 2025 and Spring 2026 (issued December 19, 2025 and May 15, 2026), and I earned Dean's List recognition twice, for Spring 2025 and Summer 2026 (issued May 16, 2025 and August 14, 2026)."
       },
       {
         title: "Academic and leadership involvement",
@@ -408,7 +408,7 @@ const experiences = [
       }
     ],
     impact: [
-      "Earned Presidential Scholar honors twice (Fall 2025 and Spring 2026) and Dean's List recognition twice (Spring 2025 and Summer 2026); expected final GPA 3.70/4.00, pending official posting.",
+      "Maintained a 4.0 GPA and earned Presidential Scholar honors twice, for Fall 2025 and Spring 2026, plus Dean's List recognition twice, for Spring 2025 and Summer 2026.",
       "Nominated by NOVA for the Transfer Scholars Network based on academic achievement.",
       "Represented NOVA's Woodbridge Campus at a board meeting.",
       "Received written appreciation from NOVA President Dr. Anne M. Kress and Woodbridge Campus Provost Dr. Richmond Hill.",
